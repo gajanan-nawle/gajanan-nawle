@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi there 👋, I'm Gajanan Nawle  
 
-<!--
-**gajanan-nawle/gajanan-nawle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 *Aspiring Data Analyst | Python • SQL • Statistics • ML | Building projects & learning every day 🚀*  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔹 About Me
+- 🎓 Background in *Statistics & Big Data*  
+- 📚 Currently exploring *Data Analytics, Machine Learning, and Finance*  
+- 💡 Interested in solving real-world problems using *data-driven insights*  
+- 🌱 Learning *advanced SQL, Python, and data visualization tools*  
+- 🎯 Goal: Build a strong career in *Analytics & Finance*  
+
+---
+
+## 🔹 Skills
+- *Languages & Tools:*  
+  🐍 Python | 📊 SQL | 📈 Excel | 📉 Power BI / Tableau  
+- *Core Areas:*  
+  ✔ Statistics & Probability  
+  ✔ Data Cleaning & Visualization  
+  ✔ Exploratory Data Analysis (EDA)  
+  ✔ Machine Learning (beginner)  
+
+---
+
+## 🔹 Projects  
+(Adding more soon!)  
+- 📂 [Student Performance Analysis](#) – Exploratory analysis using Python & Pandas  
+- 📂 [Sales Dashboard](#) – Interactive Power BI dashboard for business insights  
+- 📂 [Weather Data SQL Queries](#) – Practice queries for data extraction & analysis  
+
+---
+
+## 🔹 Connect With Me  
+🌐 [Portfolio](datascienceportfol.io/gajanannawle)
+💼 [LinkedIn](www.linkedin.com/in/gajanan-nawle)  
+📫 [Email](mailto:gajanan6499@gmail.com)  
+
+---
+
+⭐ "Data transforms decisions into opportunities."
