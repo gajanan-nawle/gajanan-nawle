@@ -25,9 +25,9 @@
 
 ## 🔹 Projects  
 (Adding more soon!)  
-- 📂 [Student Performance Analysis](#) – Exploratory analysis using Python & Pandas  
-- 📂 [Sales Dashboard](#) – Interactive Power BI dashboard for business insights  
-- 📂 [Weather Data SQL Queries](#) – Practice queries for data extraction & analysis  
+- 📂 [Excel Ecommerce Dashboard](#) – E-commerce Customer Intelligence Dashboard 
+- 📂 [Amazon Prime EDA Dashboard](#) – Interactive Power BI dashboard on Amazon Prime Content Library 
+- 📂 [Corporate Financial Audit & Risk Dashboard](#) – an end-to-end BI dashboard designed to monitor financial health across departments.
 
 ---
 
