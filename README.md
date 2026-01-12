@@ -25,9 +25,9 @@
 
 ## 🔹 Projects  
 (Adding more soon!)  
-- 📂 [Excel Ecommerce Dashboard](#) – E-commerce Customer Intelligence Dashboard 
-- 📂 [Amazon Prime EDA Dashboard](#) – Interactive Power BI dashboard on Amazon Prime Content Library 
-- 📂 [Corporate Financial Audit & Risk Dashboard](#) – an end-to-end BI dashboard designed to monitor financial health across departments.
+- 📂 [Excel Ecommerce Dashboard](https://github.com/gajanan-nawle/Excel-Ecommerce-Dashboard-Project.git) – E-commerce Customer Intelligence Dashboard 
+- 📂 [Amazon Prime EDA Dashboard](https://github.com/gajanan-nawle/Capstone-Project4-Transforming-EDAs-to-Dashboards.git) – Interactive Power BI dashboard on Amazon Prime Content Library 
+- 📂 [Corporate Financial Audit & Risk Dashboard](https://github.com/gajanan-nawle/Financial-Audit-Dashboard-SQL-PowerBI.git) – an end-to-end BI dashboard designed to monitor financial health across departments.
 
 ---
 
