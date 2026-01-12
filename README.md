@@ -19,8 +19,7 @@
 - *Core Areas:*  
   ✔ Statistics & Probability  
   ✔ Data Cleaning & Visualization  
-  ✔ Exploratory Data Analysis (EDA)  
-  ✔ Machine Learning (beginner)  
+  ✔ Exploratory Data Analysis (EDA)    
 
 ---
 
